@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment</title>
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./screen-1.css" />
+  </head>
+  <body>
+    <main class="screen" data-node-id="16:390">
+      <section class="content" aria-label="Appointment booking" data-node-id="16:391">
+        <header class="header" data-node-id="16:392">
+          <h1 class="font-heading-xl">Appointment</h1>
+          <p class="font-body-m">Artist: Aliya K.</p>
+        </header>
+
+        <section class="stepper" aria-label="Booking progress" data-node-id="16:395">
+          <div class="steps-row">
+            <div class="step step--active font-body-m" aria-current="step">1</div>
+            <span class="step-line" aria-hidden="true"></span>
+            <div class="step font-body-m">2</div>
+            <span class="step-line" aria-hidden="true"></span>
+            <div class="step font-body-m">3</div>
+          </div>
+          <div class="step-labels font-body-s">
+            <span>Details</span>
+            <span>Payment</span>
+            <span>Time</span>
+          </div>
+        </section>
+
+        <form class="booking-form" aria-label="Appointment details" data-node-id="16:396">
+          <div class="field" data-node-id="16:397">
+            <label class="field-label font-body-s" for="name-default">Name</label>
+            <div class="field-control">
+              <input
+                class="field-value font-body-m"
+                id="name-default"
+                type="text"
+                value="Value"
+                readonly
+              />
+            </div>
+          </div>
+
+          <div class="field field--focused" data-node-id="16:398">
+            <label class="field-label font-body-s" for="name-focused">Name</label>
+            <div class="field-control">
+              <input
+                class="field-value font-body-m"
+                id="name-focused"
+                type="text"
+                value="Value"
+                readonly
+              />
+            </div>
+          </div>
+
+          <div class="field field--error" data-node-id="16:399">
+            <label class="field-label font-body-s" for="name-error-input">Name</label>
+            <div class="field-control">
+              <span class="field-error font-body-s" id="name-error">Required field</span>
+              <input
+                class="field-value font-body-m"
+                id="name-error-input"
+                type="text"
+                value="Value"
+                readonly
+                aria-invalid="true"
+                aria-describedby="name-error"
+              />
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <button class="signup-button" type="button" data-node-id="16:400">
+        <span class="font-button">Sign up</span>
+      </button>
+    </main>
+  </body>
+</html>

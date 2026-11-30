@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-width: 390px;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-family);
+}
+
+.artists-screen {
+  display: flex;
+  width: 390px;
+  height: 844px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: var(--space-56) var(--space-24) var(--space-32);
+  background: var(--color-bg);
+}
+
+.artists-content {
+  display: flex;
+  width: 100%;
+  height: 723px;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-24);
+  overflow: hidden;
+}
+
+.artists-header {
+  display: flex;
+  width: 100%;
+  height: 98px;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-8);
+  overflow: hidden;
+  padding: var(--space-10);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.artists-header h1,
+.artists-header p,
+.artist-card-name,
+.artist-card-reviews,
+.artist-card-price {
+  margin: 0;
+  line-height: normal;
+}
+
+.artists-header h1,
+.artist-card-name {
+  color: var(--color-text);
+}
+
+.artists-header p,
+.artist-card-reviews {
+  color: var(--color-text-secondary);
+}
+
+.category-filters {
+  display: flex;
+  width: 100%;
+  flex: none;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-8);
+  overflow: hidden;
+  padding: var(--space-10);
+}
+
+.category-chip {
+  display: flex;
+  min-height: 32px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: var(--space-4) var(--space-12);
+  background: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.category-chip-active {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.artist-list {
+  display: flex;
+  width: 100%;
+  min-height: 0;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-12);
+  overflow: hidden;
+  padding: var(--space-10);
+}
+
+.artist-card {
+  display: flex;
+  width: 342px;
+  flex: none;
+  align-items: flex-start;
+  justify-content: center;
+  gap: var(--space-12);
+  padding: var(--space-12);
+  background: var(--color-surface);
+}
+
+.artist-card-dana {
+  height: 136px;
+}
+
+.artist-card-image {
+  width: 96px;
+  height: 96px;
+  flex: none;
+  border-radius: var(--space-12);
+  background: var(--color-placeholder);
+}
+
+.artist-card-details {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.artist-card-price {
+  color: var(--color-price);
+}
+
+.artist-specialty {
+  display: flex;
+  min-height: 32px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  padding: var(--space-4) var(--space-12);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.artist-specialty > span {
+  width: 53px;
+  text-align: center;
+}

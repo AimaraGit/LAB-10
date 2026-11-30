@@ -1,0 +1,65 @@
+:root {
+  --color-bg: #fff9f5;
+  --color-border: #a18b9a;
+  --color-error: #d32f2f;
+  --color-placeholder: #e5e5e5;
+  --color-price: #000000;
+  --color-primary: #d6006f;
+  --color-surface: #ffffff;
+  --color-text: #493342;
+  --color-text-muted: #6b5264;
+  --color-text-secondary: #6b6b6b;
+
+  --font-family: "Inter", sans-serif;
+
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-56: 56px;
+
+  --radius-pill: 999px;
+}
+
+.font-heading-xl {
+  font-family: var(--font-family);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.font-heading-m {
+  font-family: var(--font-family);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.font-body-m {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.font-body-s {
+  font-family: var(--font-family);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0;
+}
+
+.font-button {
+  font-family: var(--font-family);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0;
+}

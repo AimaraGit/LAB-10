@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointment</title>
+    <link rel="stylesheet" href="./tokens.css" />
+    <link rel="stylesheet" href="./appointment.css" />
+  </head>
+  <body>
+    <main class="appointment-screen" data-node-name="screen-3-booking" data-node-id="16:182">
+      <section class="appointment-content" aria-label="Appointment details" data-node-name="content" data-node-id="16:183">
+        <header class="booking-header" data-node-name="booking-header" data-node-id="16:184">
+          <h1 class="font-heading-xl" data-node-id="16:185">Appointment</h1>
+          <p class="font-body-m" data-node-id="16:186">Artist: Aliya K.</p>
+        </header>
+
+        <section class="booking-stepper" aria-label="Booking progress" data-node-name="Stepper" data-node-id="16:255">
+          <ol class="step-indicators" aria-hidden="true" data-node-name="steps-row" data-node-id="16:229">
+            <li class="step-indicator step-indicator-current" data-node-id="16:230">1</li>
+            <li class="step-connector" data-node-id="16:232"></li>
+            <li class="step-indicator" data-node-id="16:238">2</li>
+            <li class="step-connector" data-node-id="16:240"></li>
+            <li class="step-indicator" data-node-id="16:242">3</li>
+          </ol>
+          <ol class="step-labels">
+            <li aria-current="step" data-node-id="16:251">Details</li>
+            <li data-node-id="16:252">Payment</li>
+            <li data-node-id="16:253">Time</li>
+          </ol>
+        </section>
+
+        <form class="booking-form" id="booking-details-form" aria-label="Booking details" data-node-name="booking-form" data-node-id="16:213">
+          <div class="text-field" data-node-id="13:8">
+            <label class="field-label font-body-s" for="booking-name" data-node-id="16:256">Name</label>
+            <div class="input-control" data-node-name="input" data-node-id="16:260">
+              <input id="booking-name" name="name" type="text" value="Value" />
+            </div>
+          </div>
+
+          <div class="text-field" data-node-name="input-phone" data-node-id="16:223">
+            <label class="field-label font-body-s" for="booking-phone" data-node-id="I16:223;16:270">Phone</label>
+            <div class="input-control input-control-active" data-node-name="input" data-node-id="I16:223;16:271">
+              <input id="booking-phone" name="phone" type="tel" value="Value" aria-label="Phone" />
+            </div>
+          </div>
+
+          <div class="text-field" data-node-name="input-email" data-node-id="16:225">
+            <label class="field-label font-body-s" for="booking-email" data-node-id="I16:225;16:275">Email</label>
+            <div class="input-control input-control-error" data-node-name="input" data-node-id="I16:225;16:276">
+              <span class="field-error font-body-s" id="email-error" data-node-id="I16:225;16:277">Required field</span>
+              <input id="booking-email" name="email" type="email" value="Value" aria-invalid="true" aria-describedby="email-error" />
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <button class="confirm-booking-button font-button" type="submit" form="booking-details-form" data-node-name="button-confirm-booking" data-node-id="16:193">
+        Sign up
+      </button>
+    </main>
+  </body>
+</html>

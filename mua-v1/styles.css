@@ -1,0 +1,123 @@
+:root {
+  --color-surface: #ffffff;
+  --color-primary: #d6006f;
+  --color-chip: #f8dff5;
+  --color-text: #493342;
+  --color-text-muted: #6b5264;
+  --color-border: #a18b9a;
+  --space-12: 12px;
+  --radius-pill: 999px;
+  --font-button: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-width: 0;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: var(--font-button);
+}
+
+.stage {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding: 16px;
+}
+
+.button-frame {
+  display: flex;
+  width: 144px;
+  height: 428px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px 0 0 20px;
+}
+
+.button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 49px;
+  padding: var(--space-12) 24px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-button);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.button--primary {
+  width: 100px;
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.button--primary.button--disabled {
+  background: var(--color-chip);
+  color: var(--color-text-muted);
+}
+
+.button--secondary {
+  width: 104px;
+  min-height: 52px;
+  border: 2px solid var(--color-text);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.button--secondary:not(.button--disabled) {
+  margin-top: 4px;
+}
+
+.button--secondary.button--disabled {
+  min-height: 53px;
+  border-color: var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.button:disabled {
+  cursor: not-allowed;
+}
+
+.button:not(:disabled) {
+  cursor: pointer;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 3px;
+}
+
+@media (max-width: 176px) {
+  .stage {
+    padding: 0;
+  }
+
+  .button-frame {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding-left: clamp(8px, calc((100vw - 104px) / 2), 20px);
+  }
+
+  .button {
+    max-width: 100%;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+}
